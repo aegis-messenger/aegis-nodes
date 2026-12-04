@@ -1,5 +1,5 @@
 {
   "version": 1,
   "network": "aegis-lab-1",
-  "nodes": []
+  "nodes": ["http://203.18.98.57:8787"]
 }
