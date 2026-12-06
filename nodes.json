@@ -3,7 +3,5 @@
   "network": "aegis-lab-1",
   "nodes": [],
   "manualNodes": [],
-  "httpsIpNodes": [
-    "https://203.18.98.57:8443"
-  ]
+  "httpsIpNodes": []
 }
