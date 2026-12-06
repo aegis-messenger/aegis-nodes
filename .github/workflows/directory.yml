@@ -1,0 +1,22 @@
+name: Check node directory
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  client-compatibility:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: aegis-messenger/aegis
+          ref: 60c3210f4dfdf63dbe627efadf2aa60e1949216b
+          path: client
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.50.1'
+          cache: true
+      - run: flutter pub get --enforce-lockfile
+        working-directory: client/app
+      - run: dart --packages=client/app/.dart_tool/package_config.json check_directory.dart nodes.json
