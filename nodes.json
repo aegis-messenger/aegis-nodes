@@ -1,6 +1,6 @@
 {
   "version": 1,
   "network": "aegis-lab-1",
-  "nodes": [],
-  "manualNodes": ["http://203.18.98.57:8787"]
+  "nodes": ["https://203.18.98.57:8787"],
+  "manualNodes": []
 }
